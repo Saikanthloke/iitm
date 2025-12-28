@@ -1,0 +1,6 @@
+timestamp,event_type,severity,patient_id,description,hospital_state
+2025-12-28T10:00:00Z,er_arrival,high,P001,Trauma patient arrival - car accident,"{""icu_beds_available"": 3, ""er_queue_length"": 5, ""surgeries_scheduled"": 2, ""staff_available"": 18}"
+2025-12-28T10:15:00Z,er_arrival,medium,P002,Chest pain - requires monitoring,"{""icu_beds_available"": 3, ""er_queue_length"": 6, ""surgeries_scheduled"": 2, ""staff_available"": 18}"
+2025-12-28T10:30:00Z,icu_admission,critical,P001,Admitted to ICU - intubated,"{""icu_beds_available"": 2, ""er_queue_length"": 6, ""surgeries_scheduled"": 2, ""staff_available"": 17}"
+2025-12-28T10:45:00Z,er_arrival,normal,P003,Minor fracture - non-critical,"{""icu_beds_available"": 2, ""er_queue_length"": 7, ""surgeries_scheduled"": 2, ""staff_available"": 17}"
+2025-12-28T11:00:00Z,er_queue_update,high,P002,Patient moved to observation,"{""icu_beds_available"": 2, ""er_queue_length"": 6, ""surgeries_scheduled"": 2, ""staff_available"": 16}"

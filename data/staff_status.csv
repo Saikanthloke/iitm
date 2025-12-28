@@ -1,0 +1,11 @@
+timestamp,staff_id,name,role,status,location,availability
+2025-12-28T10:00:00Z,S001,Alice Smith,RN,available,ER,full-shift
+2025-12-28T10:00:00Z,S002,Bob Johnson,RN,working,ICU,full-shift
+2025-12-28T10:00:00Z,S003,Carol Davis,RN,available,Medical Floor,full-shift
+2025-12-28T10:00:00Z,S004,David Wilson,MD,working,OR,full-shift
+2025-12-28T10:00:00Z,S005,Emma Brown,RN,break,ER,30-min
+2025-12-28T10:00:00Z,S006,Frank Miller,CNA,available,ICU,full-shift
+2025-12-28T10:00:00Z,S007,Grace Lee,MD,available,ER,full-shift
+2025-12-28T10:00:00Z,S008,Henry Garcia,RN,working,OR,full-shift
+2025-12-28T10:00:00Z,S009,Iris Martinez,RN,available,Medical Floor,full-shift
+2025-12-28T10:00:00Z,S010,Jack Taylor,MD,on-call,Home,on-call

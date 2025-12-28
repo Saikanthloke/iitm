@@ -1,0 +1,9 @@
+timestamp,bed_id,status,patient_id,severity,notes
+2025-12-28T10:00:00Z,ICU-01,occupied,P001,critical,Trauma patient - intubated
+2025-12-28T10:15:00Z,ICU-02,occupied,P004,high,Post-op recovery
+2025-12-28T10:30:00Z,ICU-03,occupied,P005,medium,Cardiac monitoring
+2025-12-28T10:45:00Z,ICU-04,available,N/A,N/A,Cleaned and ready
+2025-12-28T10:45:00Z,ICU-05,available,N/A,N/A,Cleaned and ready
+2025-12-28T11:00:00Z,ICU-06,maintenance,N/A,N/A,Ventilator service scheduled
+2025-12-28T11:15:00Z,ICU-07,available,N/A,N/A,Cleaned and ready
+2025-12-28T11:15:00Z,ICU-08,available,N/A,N/A,Cleaned and ready

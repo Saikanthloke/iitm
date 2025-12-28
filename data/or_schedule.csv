@@ -1,0 +1,6 @@
+timestamp,surgery_id,patient_id,surgeon,procedure,status,duration_mins,scheduled_time
+2025-12-28T09:00:00Z,OR-001,P006,Dr. Smith,Appendectomy,in_progress,45,2025-12-28T08:30:00Z
+2025-12-28T09:30:00Z,OR-002,P007,Dr. Johnson,Hernia repair,in_progress,60,2025-12-28T09:00:00Z
+2025-12-28T10:00:00Z,OR-003,P008,Dr. Williams,Knee arthroscopy,scheduled,90,2025-12-28T14:00:00Z
+2025-12-28T10:15:00Z,OR-004,P009,Dr. Brown,Cataract surgery,scheduled,30,2025-12-28T15:00:00Z
+2025-12-28T10:30:00Z,OR-005,P010,Dr. Davis,ACL reconstruction,delayed,120,2025-12-28T13:00:00Z
